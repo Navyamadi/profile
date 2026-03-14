@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Navya Portfolio</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+nav h2{
+color:#22d3ee;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+nav ul li a:hover{
+color:#22d3ee;
+}
+
+
+/* HOME */
+
+.home{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+}
+
+.home-text h3{
+font-size:22px;
+}
+
+.home-text h1{
+font-size:45px;
+margin:10px 0;
+}
+
+.home-text span{
+color:#22d3ee;
+}
+
+.home-text p{
+margin-top:10px;
+max-width:500px;
+line-height:1.6;
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+margin-right:15px;
+font-size:22px;
+color:#22d3ee;
+}
+
+.btn{
+margin-top:20px;
+display:inline-block;
+background:#22d3ee;
+padding:12px 25px;
+border-radius:25px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+}
+
+.home-img img{
+width:280px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+}
+
+
+/* SECTION */
+
+section{
+padding:80px;
+}
+
+.title{
+font-size:32px;
+color:#22d3ee;
+margin-bottom:30px;
+}
+
+
+/* ABOUT */
+
+.about p{
+max-width:700px;
+line-height:1.7;
+}
+
+
+/* SKILLS */
+
+.skill{
+margin-bottom:15px;
+}
+
+.skill-name{
+margin-bottom:5px;
+}
+
+.bar{
+background:#1e293b;
+height:8px;
+border-radius:5px;
+}
+
+.bar span{
+display:block;
+height:8px;
+background:#22d3ee;
+border-radius:5px;
+}
+
+
+/* PROJECT */
+
+.project-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:350px;
+}
+
+.project-card h3{
+color:#22d3ee;
+margin-bottom:10px;
+}
+
+
+/* EDUCATION */
+
+.education p{
+margin:8px 0;
+}
+
+
+/* CERTIFICATIONS */
+
+.certifications ul{
+margin-left:20px;
+}
+
+.certifications li{
+margin-bottom:20px;
+line-height:1.6;
+}
+
+
+/* CONTACT */
+
+.contact p{
+margin:10px 0;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>Portfolio</h2>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+<div class="home-text">
+
+<h3>Hello, It's Me</h3>
+
+<h1>Madineni <span>Navya</span></h1>
+
+<h3>Java Full Stack Developer</h3>
+
+<p>
+Computer Science graduate with knowledge in Java, HTML, CSS,
+JavaScript and MySQL. Passionate about building web applications
+and eager to start my career in the IT industry.
+</p>
+
+<div class="social">
+
+<a href="mailto:madineninavya2004@gmail.com"><i class="bi bi-envelope"></i></a>
+
+            <a href="https://github.com/Navyamadi " target="_blank"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/madineni-navya" target="_blank"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <a href="C:\Users\Navya\Downloads\Navya Madineni.pdf" download class="btn">Download CV</a>
+
+</div>
+
+
+<div class="home-img">
+
+<img src="https://static.vecteezy.com/system/resources/previews/038/974/578/non_2x/ai-generated-professional-portrait-of-a-competent-woman-free-photo.jpg" alt="Profile Picture">
+</div>
+
+</section>
+
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="title">About Me</h2>
+
+<p>
+I am a Computer Science and Engineering graduate from Bharath University.
+I have a strong interest in Full Stack Development and software development.
+I enjoy learning new technologies and building applications that solve
+real-world problems.
+</p>
+
+</section>
+
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skill">
+<div class="skill-name">HTML</div>
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">CSS</div>
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Java</div>
+<div class="bar"><span style="width:75%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">JavaScript</div>
+<div class="bar"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">MySQL</div>
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+</section>
+
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="project-card">
+
+<h3>Modern Geoponics</h3>
+
+<p>
+Modern Geoponics is a web-based platform designed to help farmers
+adopt modern agriculture techniques using AI technologies.
+It provides community interaction, planning tools, and real-time
+monitoring to improve farming productivity.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+<h2 class="title">Education</h2>
+
+<p><b>Bharath University</b></p>
+<p>B.Tech Computer Science and Engineering</p>
+<p>2021 – 2025 | CGPA: 9.2</p>
+
+<br>
+
+<p><b>Narayana Junior College</b></p>
+<p>Intermediate | Marks: 899</p>
+
+<br>
+
+<p><b>Anantha Rural E.M High School</b></p>
+<p>SSC | CGPA: 9.2</p>
+
+</section>
+
+
+
+<!-- CERTIFICATIONS -->
+
+<section class="certifications">
+
+<h2 class="title">Certifications</h2>
+
+<ul>
+
+<li>
+<b>Java Full Stack Development – Wipro TalentNext</b><br>
+Completed training in Java programming, web development,
+and database management with hands-on practice.
+</li>
+
+<li>
+<b>Java Programming Internship – Coding Raja Technologies</b><br>
+Worked on Java programming tasks and improved coding
+and problem-solving skills through real-time assignments.
+</li>
+
+<li>
+<b>NPTEL Certification – Internet of Things</b><br>
+Learned IoT concepts including sensors, communication
+technologies, and real-world IoT applications.
+</li>
+
+</ul>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="title">Contact</h2>
+
+<p><b>Phone:</b> 8897956913</p>
+<p><b>Email:</b> madineninavya2004@gmail.com</p>
+<p><b>LinkedIn:</b> linkedin.com/in/madineni-navya</p>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2025 Madineni Navya | Portfolio</p>
+
+</footer>
+
+
+</body>
+</html>
